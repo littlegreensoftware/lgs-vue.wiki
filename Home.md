@@ -1,5 +1,5 @@
 # lgs-vue Documentation
 
 ## Components
-- Spinner
+- [LgsSpinner](//github.com/littlegreensoftware/lgs-vue/wiki/LgsSpinner)
 
